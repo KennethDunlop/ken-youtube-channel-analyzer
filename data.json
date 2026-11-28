@@ -1,5 +1,5 @@
 {
-  "version": "1.147",
+  "version": "1.148",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
-    "subscriberCount": 617,
+    "subscriberCount": 618,
     "videoCount": 878,
-    "channelViews": 130643,
+    "channelViews": 130660,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-11-28T07:00:58.077Z",
+    "lastUpdated": "2026-11-28T19:00:59.164Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -306,7 +306,7 @@
     },
     {
       "date": "2026-11-28",
-      "subscriberCount": 617
+      "subscriberCount": 618
     }
   ],
   "videos": [
@@ -537,7 +537,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6697,
+      "views": 6704,
       "likes": 279,
       "comments": 32,
       "durationSeconds": 454
@@ -557,7 +557,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2695,
+      "views": 2697,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -627,7 +627,7 @@
       "title": "How to make good liquid sloshing sounds for your game",
       "publishedAt": "2022-12-12T21:39:37Z",
       "thumbnail": "thumbs/-Tq-f8VU9Dg.jpg",
-      "views": 1844,
+      "views": 1845,
       "likes": 57,
       "comments": 1,
       "durationSeconds": 19
@@ -637,7 +637,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1711,
+      "views": 1712,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
