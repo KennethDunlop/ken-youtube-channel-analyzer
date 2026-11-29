@@ -1,5 +1,5 @@
 {
-  "version": "1.148",
+  "version": "1.149",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 618,
     "videoCount": 878,
-    "channelViews": 130660,
+    "channelViews": 130686,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-11-28T19:00:59.164Z",
+    "lastUpdated": "2026-11-29T07:00:47.574Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -307,6 +307,10 @@
     {
       "date": "2026-11-28",
       "subscriberCount": 618
+    },
+    {
+      "date": "2026-11-29",
+      "subscriberCount": 618
     }
   ],
   "videos": [
@@ -315,7 +319,7 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 754,
+      "views": 757,
       "likes": 34,
       "comments": 10,
       "durationSeconds": 435
@@ -395,7 +399,7 @@
       "title": "Deus Ex is a Megaten game basically",
       "publishedAt": "2026-03-10T18:36:58Z",
       "thumbnail": "thumbs/hzFO30L1Txs.jpg",
-      "views": 469,
+      "views": 470,
       "likes": 20,
       "comments": 8,
       "durationSeconds": 969
@@ -405,7 +409,7 @@
       "title": "Deus Ex matches Paradise Lost really closely",
       "publishedAt": "2026-02-02T17:33:03Z",
       "thumbnail": "thumbs/3kKqzjDePMY.jpg",
-      "views": 750,
+      "views": 751,
       "likes": 41,
       "comments": 10,
       "durationSeconds": 1010
@@ -435,7 +439,7 @@
       "title": "Deus Ex is still the best game ever made",
       "publishedAt": "2025-08-20T19:54:17Z",
       "thumbnail": "thumbs/sSDgmkQy6Ok.jpg",
-      "views": 376,
+      "views": 380,
       "likes": 29,
       "comments": 7,
       "durationSeconds": 1225
@@ -516,7 +520,7 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 754,
+    "views": 757,
     "likes": 34,
     "comments": 10,
     "durationSeconds": 435
@@ -537,7 +541,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6704,
+      "views": 6710,
       "likes": 279,
       "comments": 32,
       "durationSeconds": 454
@@ -597,7 +601,7 @@
       "title": "My Journey: From Klik & Play to Building A Community of Heroic Game Devs",
       "publishedAt": "2024-10-01T12:15:52Z",
       "thumbnail": "thumbs/mRtdyKInujs.jpg",
-      "views": 2240,
+      "views": 2241,
       "likes": 119,
       "comments": 17,
       "durationSeconds": 417
@@ -617,7 +621,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 1964,
+      "views": 1965,
       "likes": 84,
       "comments": 7,
       "durationSeconds": 1079
@@ -637,7 +641,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1712,
+      "views": 1715,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
