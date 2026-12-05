@@ -1,5 +1,5 @@
 {
-  "version": "1.160",
+  "version": "1.161",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
-    "subscriberCount": 620,
+    "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 130923,
+    "channelViews": 130939,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-05T07:00:31.238Z",
+    "lastUpdated": "2026-12-05T19:00:30.563Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -334,7 +334,7 @@
     },
     {
       "date": "2026-12-05",
-      "subscriberCount": 620
+      "subscriberCount": 619
     }
   ],
   "videos": [
@@ -353,7 +353,7 @@
       "title": "How to find your hidden talents",
       "publishedAt": "2026-05-31T20:29:36Z",
       "thumbnail": "thumbs/yvfn86H70jw.jpg",
-      "views": 35,
+      "views": 36,
       "likes": 3,
       "comments": 1,
       "durationSeconds": 2145
@@ -373,7 +373,7 @@
       "title": "Why did Macaulay Culkin appear in my dream?",
       "publishedAt": "2026-03-26T22:45:56Z",
       "thumbnail": "thumbs/Pc-alFpdI9o.jpg",
-      "views": 49,
+      "views": 50,
       "likes": 1,
       "comments": 1,
       "durationSeconds": 13
@@ -565,7 +565,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6788,
+      "views": 6789,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -585,7 +585,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2712,
+      "views": 2714,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
