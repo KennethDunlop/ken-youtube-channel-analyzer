@@ -1,5 +1,5 @@
 {
-  "version": "1.161",
+  "version": "1.162",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 130939,
+    "channelViews": 130944,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-05T19:00:30.563Z",
+    "lastUpdated": "2026-12-06T07:00:32.929Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -335,6 +335,10 @@
     {
       "date": "2026-12-05",
       "subscriberCount": 619
+    },
+    {
+      "date": "2026-12-06",
+      "subscriberCount": 619
     }
   ],
   "videos": [
@@ -433,7 +437,7 @@
       "title": "Deus Ex matches Paradise Lost really closely",
       "publishedAt": "2026-02-02T17:33:03Z",
       "thumbnail": "thumbs/3kKqzjDePMY.jpg",
-      "views": 755,
+      "views": 756,
       "likes": 41,
       "comments": 10,
       "durationSeconds": 1010
@@ -463,7 +467,7 @@
       "title": "Deus Ex is still the best game ever made",
       "publishedAt": "2025-08-20T19:54:17Z",
       "thumbnail": "thumbs/sSDgmkQy6Ok.jpg",
-      "views": 387,
+      "views": 388,
       "likes": 29,
       "comments": 7,
       "durationSeconds": 1225
@@ -565,7 +569,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6789,
+      "views": 6794,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -645,7 +649,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 1983,
+      "views": 1985,
       "likes": 84,
       "comments": 7,
       "durationSeconds": 1079
@@ -655,7 +659,7 @@
       "title": "How to make good liquid sloshing sounds for your game",
       "publishedAt": "2022-12-12T21:39:37Z",
       "thumbnail": "thumbs/-Tq-f8VU9Dg.jpg",
-      "views": 1848,
+      "views": 1849,
       "likes": 57,
       "comments": 1,
       "durationSeconds": 19
@@ -665,7 +669,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1730,
+      "views": 1731,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
