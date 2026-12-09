@@ -1,5 +1,5 @@
 {
-  "version": "1.168",
+  "version": "1.169",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131064,
+    "channelViews": 131071,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-09T07:01:09.313Z",
+    "lastUpdated": "2026-12-09T19:01:09.563Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -359,7 +359,7 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 764,
+      "views": 765,
       "likes": 34,
       "comments": 10,
       "durationSeconds": 435
@@ -369,7 +369,7 @@
       "title": "How to find your hidden talents",
       "publishedAt": "2026-05-31T20:29:36Z",
       "thumbnail": "thumbs/yvfn86H70jw.jpg",
-      "views": 36,
+      "views": 37,
       "likes": 3,
       "comments": 1,
       "durationSeconds": 2145
@@ -539,7 +539,7 @@
       "title": "How I fixed the weird diagonal stripes on the planet maps",
       "publishedAt": "2025-03-19T13:59:03Z",
       "thumbnail": "thumbs/xJ3K4W2p8YM.jpg",
-      "views": 1503,
+      "views": 1504,
       "likes": 27,
       "comments": 1,
       "durationSeconds": 20
@@ -560,7 +560,7 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 764,
+    "views": 765,
     "likes": 34,
     "comments": 10,
     "durationSeconds": 435
@@ -581,7 +581,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6841,
+      "views": 6848,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -601,7 +601,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2722,
+      "views": 2723,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -661,7 +661,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 1995,
+      "views": 1996,
       "likes": 85,
       "comments": 7,
       "durationSeconds": 1079
@@ -711,7 +711,7 @@
       "title": "How I fixed the weird diagonal stripes on the planet maps",
       "publishedAt": "2025-03-19T13:59:03Z",
       "thumbnail": "thumbs/xJ3K4W2p8YM.jpg",
-      "views": 1503,
+      "views": 1504,
       "likes": 27,
       "comments": 1,
       "durationSeconds": 20
