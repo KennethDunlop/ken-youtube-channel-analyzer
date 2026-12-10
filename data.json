@@ -1,5 +1,5 @@
 {
-  "version": "1.169",
+  "version": "1.170",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131071,
+    "channelViews": 131089,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-09T19:01:09.563Z",
+    "lastUpdated": "2026-12-10T07:01:09.020Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -351,6 +351,10 @@
     {
       "date": "2026-12-09",
       "subscriberCount": 619
+    },
+    {
+      "date": "2026-12-10",
+      "subscriberCount": 619
     }
   ],
   "videos": [
@@ -581,7 +585,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6848,
+      "views": 6853,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -661,7 +665,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 1996,
+      "views": 1998,
       "likes": 85,
       "comments": 7,
       "durationSeconds": 1079
