@@ -1,5 +1,5 @@
 {
-  "version": "1.171",
+  "version": "1.172",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -11,7 +11,7 @@
     "videoCount": 878,
     "channelViews": 131101,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-10T19:01:09.055Z",
+    "lastUpdated": "2026-12-11T07:01:09.653Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -355,6 +355,10 @@
     {
       "date": "2026-12-10",
       "subscriberCount": 619
+    },
+    {
+      "date": "2026-12-11",
+      "subscriberCount": 619
     }
   ],
   "videos": [
@@ -363,7 +367,7 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 765,
+      "views": 766,
       "likes": 34,
       "comments": 10,
       "durationSeconds": 435
@@ -564,7 +568,7 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 765,
+    "views": 766,
     "likes": 34,
     "comments": 10,
     "durationSeconds": 435
@@ -585,7 +589,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6859,
+      "views": 6867,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -645,7 +649,7 @@
       "title": "My Journey: From Klik & Play to Building A Community of Heroic Game Devs",
       "publishedAt": "2024-10-01T12:15:52Z",
       "thumbnail": "thumbs/mRtdyKInujs.jpg",
-      "views": 2248,
+      "views": 2249,
       "likes": 119,
       "comments": 17,
       "durationSeconds": 417
@@ -665,7 +669,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 1998,
+      "views": 2002,
       "likes": 85,
       "comments": 7,
       "durationSeconds": 1079
@@ -685,7 +689,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1740,
+      "views": 1741,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
