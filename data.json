@@ -1,5 +1,5 @@
 {
-  "version": "1.174",
+  "version": "1.175",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131139,
+    "channelViews": 131154,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-12T07:00:59.983Z",
+    "lastUpdated": "2026-12-12T19:00:59.538Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -411,7 +411,7 @@
       "title": "Crocodiles in a swimming pool! #dreams",
       "publishedAt": "2026-03-23T21:50:35Z",
       "thumbnail": "thumbs/Ur_532cLTXE.jpg",
-      "views": 502,
+      "views": 503,
       "likes": 4,
       "comments": 1,
       "durationSeconds": 47
@@ -471,7 +471,7 @@
       "title": "The 6th demo of Super Space Galaxy is here!",
       "publishedAt": "2025-09-28T15:55:06Z",
       "thumbnail": "thumbs/_t4MAe8cHz8.jpg",
-      "views": 920,
+      "views": 924,
       "likes": 25,
       "comments": 7,
       "durationSeconds": 59
@@ -481,7 +481,7 @@
       "title": "Super Space Galaxy - V6 Trailer",
       "publishedAt": "2025-09-14T21:16:25Z",
       "thumbnail": "thumbs/8rQOyTl5A-8.jpg",
-      "views": 311,
+      "views": 312,
       "likes": 12,
       "comments": 3,
       "durationSeconds": 59
@@ -593,7 +593,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6883,
+      "views": 6884,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -613,7 +613,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2726,
+      "views": 2727,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -693,7 +693,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1741,
+      "views": 1742,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
