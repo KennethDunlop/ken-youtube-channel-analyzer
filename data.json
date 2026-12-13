@@ -1,5 +1,5 @@
 {
-  "version": "1.176",
+  "version": "1.177",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131170,
+    "channelViews": 131187,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-13T07:01:00.115Z",
+    "lastUpdated": "2026-12-13T19:00:15.690Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -597,7 +597,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6889,
+      "views": 6896,
       "likes": 281,
       "comments": 32,
       "durationSeconds": 454
@@ -677,7 +677,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 2004,
+      "views": 2005,
       "likes": 85,
       "comments": 7,
       "durationSeconds": 1079
@@ -687,7 +687,7 @@
       "title": "How to make good liquid sloshing sounds for your game",
       "publishedAt": "2022-12-12T21:39:37Z",
       "thumbnail": "thumbs/-Tq-f8VU9Dg.jpg",
-      "views": 1855,
+      "views": 1857,
       "likes": 57,
       "comments": 1,
       "durationSeconds": 19
@@ -757,7 +757,7 @@
       "title": "How to make a \"Physics Engine\" in Clickteam Fusion",
       "publishedAt": "2023-11-03T18:39:11Z",
       "thumbnail": "thumbs/x-EPJREh8O0.jpg",
-      "views": 1392,
+      "views": 1393,
       "likes": 44,
       "comments": 3,
       "durationSeconds": 581
