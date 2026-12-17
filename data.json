@@ -1,5 +1,5 @@
 {
-  "version": "1.183",
+  "version": "1.184",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 620,
     "videoCount": 878,
-    "channelViews": 131265,
+    "channelViews": 131277,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-16T19:00:17.430Z",
+    "lastUpdated": "2026-12-17T07:00:13.809Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -379,6 +379,10 @@
     {
       "date": "2026-12-16",
       "subscriberCount": 620
+    },
+    {
+      "date": "2026-12-17",
+      "subscriberCount": 620
     }
   ],
   "videos": [
@@ -387,7 +391,7 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 770,
+      "views": 771,
       "likes": 34,
       "comments": 10,
       "durationSeconds": 435
@@ -497,7 +501,7 @@
       "title": "Super Space Galaxy - V6 Trailer",
       "publishedAt": "2025-09-14T21:16:25Z",
       "thumbnail": "thumbs/8rQOyTl5A-8.jpg",
-      "views": 312,
+      "views": 313,
       "likes": 12,
       "comments": 3,
       "durationSeconds": 59
@@ -588,7 +592,7 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 770,
+    "views": 771,
     "likes": 34,
     "comments": 10,
     "durationSeconds": 435
@@ -609,7 +613,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6926,
+      "views": 6931,
       "likes": 282,
       "comments": 32,
       "durationSeconds": 454
@@ -629,7 +633,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2729,
+      "views": 2731,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -709,7 +713,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1755,
+      "views": 1757,
       "likes": 27,
       "comments": 2,
       "durationSeconds": 22
@@ -769,7 +773,7 @@
       "title": "How to make a \"Physics Engine\" in Clickteam Fusion",
       "publishedAt": "2023-11-03T18:39:11Z",
       "thumbnail": "thumbs/x-EPJREh8O0.jpg",
-      "views": 1396,
+      "views": 1399,
       "likes": 44,
       "comments": 3,
       "durationSeconds": 581
