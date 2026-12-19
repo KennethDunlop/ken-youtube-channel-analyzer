@@ -1,5 +1,5 @@
 {
-  "version": "1.187",
+  "version": "1.188",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 620,
     "videoCount": 878,
-    "channelViews": 131322,
+    "channelViews": 131330,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-18T19:00:16.594Z",
+    "lastUpdated": "2026-12-19T07:00:36.294Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -387,6 +387,10 @@
     {
       "date": "2026-12-18",
       "subscriberCount": 620
+    },
+    {
+      "date": "2026-12-19",
+      "subscriberCount": 620
     }
   ],
   "videos": [
@@ -617,7 +621,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 6950,
+      "views": 6957,
       "likes": 282,
       "comments": 32,
       "durationSeconds": 454
@@ -707,7 +711,7 @@
       "title": "How to make good liquid sloshing sounds for your game",
       "publishedAt": "2022-12-12T21:39:37Z",
       "thumbnail": "thumbs/-Tq-f8VU9Dg.jpg",
-      "views": 1858,
+      "views": 1860,
       "likes": 57,
       "comments": 1,
       "durationSeconds": 19
