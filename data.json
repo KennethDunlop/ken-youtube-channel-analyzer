@@ -1,5 +1,5 @@
 {
-  "version": "1.200",
+  "version": "1.201",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131539,
+    "channelViews": 131551,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-25T07:00:31.775Z",
+    "lastUpdated": "2026-12-25T19:01:08.441Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -636,7 +636,7 @@
       "publishedAt": "2025-02-12T12:00:23Z",
       "thumbnail": "thumbs/pZPgb8-KMWM.jpg",
       "views": 8454,
-      "likes": 375,
+      "likes": 374,
       "comments": 21,
       "durationSeconds": 20
     },
@@ -645,7 +645,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7036,
+      "views": 7041,
       "likes": 282,
       "comments": 32,
       "durationSeconds": 454
@@ -665,7 +665,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2749,
+      "views": 2754,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
