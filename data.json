@@ -1,5 +1,5 @@
 {
-  "version": "1.204",
+  "version": "1.205",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131624,
+    "channelViews": 131639,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-27T07:01:07.298Z",
+    "lastUpdated": "2026-12-27T19:01:07.585Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -653,7 +653,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7071,
+      "views": 7077,
       "likes": 282,
       "comments": 32,
       "durationSeconds": 454
@@ -713,7 +713,7 @@
       "title": "My Journey: From Klik & Play to Building A Community of Heroic Game Devs",
       "publishedAt": "2024-10-01T12:15:52Z",
       "thumbnail": "thumbs/mRtdyKInujs.jpg",
-      "views": 2265,
+      "views": 2266,
       "likes": 120,
       "comments": 17,
       "durationSeconds": 417
