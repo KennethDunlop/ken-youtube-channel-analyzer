@@ -1,5 +1,5 @@
 {
-  "version": "1.210",
+  "version": "1.211",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131732,
+    "channelViews": 131760,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-30T07:00:38.877Z",
+    "lastUpdated": "2026-12-30T19:00:39.857Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -443,8 +443,8 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 777,
-      "likes": 34,
+      "views": 779,
+      "likes": 35,
       "comments": 10,
       "durationSeconds": 435
     },
@@ -644,8 +644,8 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 777,
-    "likes": 34,
+    "views": 779,
+    "likes": 35,
     "comments": 10,
     "durationSeconds": 435
   },
@@ -665,7 +665,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7107,
+      "views": 7110,
       "likes": 283,
       "comments": 32,
       "durationSeconds": 454
