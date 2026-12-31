@@ -1,5 +1,5 @@
 {
-  "version": "1.211",
+  "version": "1.212",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 619,
     "videoCount": 878,
-    "channelViews": 131760,
+    "channelViews": 131780,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2026-12-30T19:00:39.857Z",
+    "lastUpdated": "2026-12-31T07:00:51.859Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -435,6 +435,10 @@
     {
       "date": "2026-12-30",
       "subscriberCount": 619
+    },
+    {
+      "date": "2026-12-31",
+      "subscriberCount": 619
     }
   ],
   "videos": [
@@ -553,7 +557,7 @@
       "title": "Super Space Galaxy - V6 Trailer",
       "publishedAt": "2025-09-14T21:16:25Z",
       "thumbnail": "thumbs/8rQOyTl5A-8.jpg",
-      "views": 320,
+      "views": 322,
       "likes": 13,
       "comments": 3,
       "durationSeconds": 59
@@ -665,7 +669,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7110,
+      "views": 7121,
       "likes": 283,
       "comments": 32,
       "durationSeconds": 454
@@ -685,7 +689,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2760,
+      "views": 2762,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -765,7 +769,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1798,
+      "views": 1803,
       "likes": 28,
       "comments": 2,
       "durationSeconds": 22
@@ -815,7 +819,7 @@
       "title": "How to make a \"Physics Engine\" in Clickteam Fusion",
       "publishedAt": "2023-11-03T18:39:11Z",
       "thumbnail": "thumbs/x-EPJREh8O0.jpg",
-      "views": 1416,
+      "views": 1417,
       "likes": 43,
       "comments": 3,
       "durationSeconds": 581
