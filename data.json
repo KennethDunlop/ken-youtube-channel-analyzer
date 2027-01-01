@@ -1,5 +1,5 @@
 {
-  "version": "1.214",
+  "version": "1.215",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -7,11 +7,11 @@
     "avatarLarge": "thumbs/avatar-large.jpg",
     "banner": "thumbs/banner.jpg",
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
-    "subscriberCount": 619,
+    "subscriberCount": 618,
     "videoCount": 878,
-    "channelViews": 131791,
+    "channelViews": 131840,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2027-01-01T07:00:17.325Z",
+    "lastUpdated": "2027-01-01T19:00:17.470Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -442,7 +442,7 @@
     },
     {
       "date": "2027-01-01",
-      "subscriberCount": 619
+      "subscriberCount": 618
     }
   ],
   "videos": [
@@ -571,7 +571,7 @@
       "title": "Deus Ex is still the best game ever made",
       "publishedAt": "2025-08-20T19:54:17Z",
       "thumbnail": "thumbs/sSDgmkQy6Ok.jpg",
-      "views": 393,
+      "views": 394,
       "likes": 29,
       "comments": 7,
       "durationSeconds": 1225
@@ -673,7 +673,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7130,
+      "views": 7139,
       "likes": 283,
       "comments": 32,
       "durationSeconds": 454
@@ -763,7 +763,7 @@
       "title": "How to make good liquid sloshing sounds for your game",
       "publishedAt": "2022-12-12T21:39:37Z",
       "thumbnail": "thumbs/-Tq-f8VU9Dg.jpg",
-      "views": 1865,
+      "views": 1866,
       "likes": 57,
       "comments": 1,
       "durationSeconds": 19
@@ -773,7 +773,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1814,
+      "views": 1815,
       "likes": 28,
       "comments": 2,
       "durationSeconds": 22
@@ -823,7 +823,7 @@
       "title": "How to make a \"Physics Engine\" in Clickteam Fusion",
       "publishedAt": "2023-11-03T18:39:11Z",
       "thumbnail": "thumbs/x-EPJREh8O0.jpg",
-      "views": 1421,
+      "views": 1422,
       "likes": 43,
       "comments": 3,
       "durationSeconds": 581
