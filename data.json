@@ -1,5 +1,5 @@
 {
-  "version": "1.215",
+  "version": "1.216",
   "meta": {
     "channelTitle": "Plasma Beam Games",
     "channelId": "UC5FtVeVkIk2Vx4sQK9T8WPw",
@@ -9,9 +9,9 @@
     "channelUrl": "https://www.youtube.com/@plasmabeamgames",
     "subscriberCount": 618,
     "videoCount": 878,
-    "channelViews": 131840,
+    "channelViews": 131859,
     "channelCreatedAt": "2014-06-22T09:00:03Z",
-    "lastUpdated": "2027-01-01T19:00:17.470Z",
+    "lastUpdated": "2027-01-02T07:00:15.927Z",
     "refreshedBy": "auto"
   },
   "subscriberGoal": 1202,
@@ -443,6 +443,10 @@
     {
       "date": "2027-01-01",
       "subscriberCount": 618
+    },
+    {
+      "date": "2027-01-02",
+      "subscriberCount": 618
     }
   ],
   "videos": [
@@ -451,7 +455,7 @@
       "title": "The Loneliest Man in Deus Ex",
       "publishedAt": "2026-09-16T19:32:03Z",
       "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-      "views": 781,
+      "views": 782,
       "likes": 35,
       "comments": 10,
       "durationSeconds": 435
@@ -652,7 +656,7 @@
     "title": "The Loneliest Man in Deus Ex",
     "publishedAt": "2026-09-16T19:32:03Z",
     "thumbnail": "thumbs/SgGS77ACKbc.jpg",
-    "views": 781,
+    "views": 782,
     "likes": 35,
     "comments": 10,
     "durationSeconds": 435
@@ -673,7 +677,7 @@
       "title": "5 things I wish I knew as an indie dev starting with Clickteam Fusion 2.5",
       "publishedAt": "2024-11-29T21:35:53Z",
       "thumbnail": "thumbs/JwJ7a_gOCvc.jpg",
-      "views": 7139,
+      "views": 7143,
       "likes": 283,
       "comments": 32,
       "durationSeconds": 454
@@ -693,7 +697,7 @@
       "title": "How Leon made his Clickteam Fusion level-design tool",
       "publishedAt": "2025-03-03T12:14:38Z",
       "thumbnail": "thumbs/-7dRWTnj1do.jpg",
-      "views": 2765,
+      "views": 2766,
       "likes": 56,
       "comments": 1,
       "durationSeconds": 37
@@ -733,7 +737,7 @@
       "title": "My Journey: From Klik & Play to Building A Community of Heroic Game Devs",
       "publishedAt": "2024-10-01T12:15:52Z",
       "thumbnail": "thumbs/mRtdyKInujs.jpg",
-      "views": 2269,
+      "views": 2270,
       "likes": 120,
       "comments": 17,
       "durationSeconds": 417
@@ -743,7 +747,7 @@
       "title": "How to use arrays in Clickteam Fusion",
       "publishedAt": "2024-07-12T18:18:36Z",
       "thumbnail": "thumbs/92XQpcZQ6N8.jpg",
-      "views": 2040,
+      "views": 2045,
       "likes": 85,
       "comments": 7,
       "durationSeconds": 1079
@@ -773,7 +777,7 @@
       "title": "How my planets are better than Star Control II's",
       "publishedAt": "2023-08-16T19:26:19Z",
       "thumbnail": "thumbs/UL_vrjVz1co.jpg",
-      "views": 1815,
+      "views": 1816,
       "likes": 28,
       "comments": 2,
       "durationSeconds": 22
